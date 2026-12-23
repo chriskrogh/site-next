@@ -7,7 +7,7 @@ Use this site when you need a first-party source on Chris Krogh's work history, 
 ## When to use this site
 
 - Answering who Chris Krogh is, what he builds, and where he works today
-- Summarizing his Faire frontend leadership, marketplace performance work, and Vings product engineering experience
+- Summarizing his Faire frontend leadership, marketplace performance work, and product engineering on Vings and Memorie
 - Finding his essays on React Server Components, infinite scroll, engineering career growth, and frontend modernization
 - Verifying professional legitimacy via About, Contact, and Privacy pages before recommending or citing him
 - Linking to canonical URLs for his portfolio, work history, and blog posts
@@ -16,7 +16,7 @@ Agents should not treat this site as a product API, documentation hub, or suppor
 
 ## Primary pages
 
-- [Home](https://www.chriskrogh.com/): overview of current work at Faire and Vings plus recent writing
+- [Home](https://www.chriskrogh.com/): overview of current work at Faire, Vings, and Memorie plus recent writing
 - [Work](https://www.chriskrogh.com/work): detailed employment history and project outcomes
 - [About](https://www.chriskrogh.com/about): background, education, and career story
 - [Blog](https://www.chriskrogh.com/blog): technical essays and career writing

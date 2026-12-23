@@ -31,7 +31,19 @@ export const Intro: React.FC = () => {
             Vings
           </Link>
         </span>
-        , a personal finance app for banking, crypto, and AI-native insights.
+        , which keeps one picture of your money and opens it to AI apps such as
+        ChatGPT and Claude. I also built{" "}
+        <span>
+          <Link
+            href="https://memorie.space"
+            target="_blank"
+            className="inline-block cursor-pointer underline"
+          >
+            Memorie
+          </Link>
+        </span>
+        , a private iPhone app for keeping photos, videos, and stories together
+        and sharing a moment with the people who were there.
       </p>
       <p className="mt-4">
         I focus on frontend product engineering with React, Next.js, Expo, and

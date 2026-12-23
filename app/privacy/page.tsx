@@ -41,8 +41,8 @@ const Page: React.FC = () => {
         <h2 className="mb-4 mt-8">Third-party links</h2>
         <p className="mb-4">
           Pages on this site link to external services such as GitHub, LinkedIn,
-          X, Faire, and Vings. Those services have their own privacy policies
-          and may collect information when you visit them.
+          X, Faire, Vings, and Memorie. Those services have their own privacy
+          policies and may collect information when you visit them.
         </p>
         <h2 className="mb-4 mt-8">Contact</h2>
         <p className="mb-4">

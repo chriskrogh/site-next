@@ -20,7 +20,7 @@ const HOME_MARKDOWN = `# ${SITE_NAME}
 
 ${DEFAULT_DESCRIPTION}
 
-I'm ${AUTHOR_NAME}, a Staff Software Engineer at [Faire](https://www.faire.com) building retailer shopping experiences with React, Next.js, and TypeScript. Outside Faire, I shipped [Vings](https://www.vin.gs), a personal finance app for banking, crypto, budgets, and AI-native insights.
+I'm ${AUTHOR_NAME}, a Staff Software Engineer at [Faire](https://www.faire.com) building retailer shopping experiences with React, Next.js, and TypeScript. Outside Faire, I shipped [Vings](https://www.vin.gs), which keeps one picture of your money and opens it to AI apps such as ChatGPT and Claude, and [Memorie](https://memorie.space), a private iPhone app for keeping photos, videos, and stories together.
 
 ## Recent work
 
@@ -32,9 +32,15 @@ I'm ${AUTHOR_NAME}, a Staff Software Engineer at [Faire](https://www.faire.com) 
 
 ### Vings — Founder / Builder (shipped June 2025)
 
-- Built a personal finance app for banking, crypto, budgets, and goals
-- Shipped web, native, and backend experiences with React, Next.js, Expo, and TypeScript
-- Added AI-native insights through Today Feed and Copilot experiences
+- Keeps one picture of your money across banking, cards, investments, and crypto
+- Opens that picture to AI apps such as ChatGPT and Claude
+- Also available through an MCP server and API for your own tools
+
+### Memorie — Founder / Builder (shipped December 2026)
+
+- Private iPhone app for keeping photos, videos, and stories together
+- Share a Moment or a whole Memory with the people who were there
+- Viewers can message and react; collaborators can add photos and videos
 
 ## Writing
 
@@ -50,7 +56,7 @@ I publish essays about React, Next.js, product engineering, and career growth. S
 
 const WORK_MARKDOWN = `# Work
 
-A snapshot of ${AUTHOR_NAME}'s software engineering work at Faire and Vings.
+A snapshot of ${AUTHOR_NAME}'s software engineering work at Faire, Vings, and Memorie.
 
 ## Faire
 
@@ -66,7 +72,11 @@ Frontend Engineer Intern (Jan 2021 – Apr 2021): built retailer apparel feature
 
 ## Vings
 
-Founder / Builder (shipped June 2025): shipped [Vings](https://www.vin.gs), a personal finance app for banking and crypto wealth. The product connects accounts, transactions, budgets, goals, portfolio tracking, and pricing across web and mobile, with AI-native Today Feed insights and a financial copilot. Built with React, Next.js, Expo, TypeScript, tRPC, and Postgres.
+Founder / Builder (shipped June 2025): shipped [Vings](https://www.vin.gs), which keeps one picture of your money across banking, cards, investments, and crypto. That picture is open to AI apps such as ChatGPT and Claude. Connected apps read only the data you approve. Built with React, Next.js, Expo, TypeScript, tRPC, and Postgres, with an MCP server and API for people who want to bring their own tools.
+
+## Memorie
+
+Founder / Builder (shipped December 2026): shipped [Memorie](https://memorie.space), a private iPhone app for keeping photos, videos, and stories together. A Memory holds Moments, and each Moment can include photos, videos, a place, and a few words. People can share a Moment or a whole Memory with viewers and collaborators. The library starts private and works offline without an account.
 `;
 
 const ABOUT_MARKDOWN = `# About ${AUTHOR_NAME}
@@ -79,7 +89,7 @@ After graduating, I moved to Toronto and joined [Faire](https://www.faire.com) f
 
 - University of Waterloo — Bachelor of Computer Science (Statistics Minor), 2017–2022
 - Five internships across product engineering teams before returning to Faire full time
-- Currently Staff Software Engineer at Faire; previously built and shipped Vings
+- Currently Staff Software Engineer at Faire; previously built and shipped Vings and Memorie
 
 ## Links
 
@@ -128,7 +138,7 @@ Some blog posts display a lightweight hit counter backed by a server-side key-va
 
 ## Third-party links
 
-Pages on this site link to external services such as GitHub, LinkedIn, X, Faire, and Vings. Those services have their own privacy policies and may collect information when you visit them.
+Pages on this site link to external services such as GitHub, LinkedIn, X, Faire, Vings, and Memorie. Those services have their own privacy policies and may collect information when you visit them.
 
 ## Contact
 

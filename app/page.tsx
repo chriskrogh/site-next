@@ -19,6 +19,7 @@ export const metadata: Metadata = createPageMetadata({
     "Staff Software Engineer",
     "Faire",
     "Vings",
+    "Memorie",
     "React",
     "Next.js",
     "Expo",

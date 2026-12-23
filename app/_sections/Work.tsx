@@ -85,16 +85,60 @@ export const Work: React.FC = () => {
           <CardContent>
             <ul className="pl-4" style={{ listStyleType: "square" }}>
               <li className="mb-2 md:mb-0">
-                Built a personal finance app for banking, crypto, budgets, and
-                goals
+                Keeps one picture of your money across banking, cards,
+                investments, and crypto
               </li>
               <li className="mb-2 md:mb-0">
-                Shipped web, native, and backend experiences with React,
-                Next.js, Expo, and TypeScript
+                Opens that picture to AI apps such as ChatGPT and Claude
               </li>
               <li>
-                Added AI-native insights through Today Feed and Copilot
-                experiences
+                Also available through an MCP server and API for your own tools
+              </li>
+            </ul>
+          </CardContent>
+          <CardFooter>
+            <Button asChild>
+              <Link href="/work" prefetch={false}>
+                Learn more
+              </Link>
+            </Button>
+          </CardFooter>
+        </Card>
+
+        <Card>
+          <CardHeader>
+            <Button variant="link" asChild className="p-0">
+              <Link
+                href="https://memorie.space"
+                target="_blank"
+                className="w-fit"
+              >
+                <CardTitle className="flex items-center gap-2">
+                  <Image
+                    src="/memorie.png"
+                    alt=""
+                    width={20}
+                    height={20}
+                    className="h-5 w-auto"
+                  />
+                  Memorie
+                </CardTitle>
+              </Link>
+            </Button>
+            <CardDescription>Project · Shipped December 2026</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <ul className="pl-4" style={{ listStyleType: "square" }}>
+              <li className="mb-2 md:mb-0">
+                Private iPhone app for keeping photos, videos, and stories
+                together
+              </li>
+              <li className="mb-2 md:mb-0">
+                Share a Moment or a whole Memory with the people who were there
+              </li>
+              <li>
+                Viewers can message and react; collaborators can add photos and
+                videos
               </li>
             </ul>
           </CardContent>
