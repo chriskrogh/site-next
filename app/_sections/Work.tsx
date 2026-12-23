@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { MemorieMark } from "@/app/_components/MemorieMark";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -115,7 +114,13 @@ export const Work: React.FC = () => {
                 className="w-fit"
               >
                 <CardTitle className="flex items-center gap-2">
-                  <MemorieMark className="h-5 w-5 text-foreground" />
+                  <Image
+                    src="/memorie.svg"
+                    alt=""
+                    width={20}
+                    height={20}
+                    className="h-5 w-auto dark:invert"
+                  />
                   Memorie
                 </CardTitle>
               </Link>

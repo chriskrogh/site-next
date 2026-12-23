@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 
-import { MemorieMark } from "@/app/_components/MemorieMark";
 import { createPageMetadata } from "@/app/_utils/seo";
 
 import { CONTAINER_CLASSNAME, CONTENT_CONTAINER_CLASSNAME } from "../styles";
@@ -164,7 +163,13 @@ const Page: React.FC = () => {
 
         <section className="mt-12">
           <div className="mb-8 flex items-center gap-3">
-            <MemorieMark className="h-8 w-8 text-foreground" />
+            <Image
+              src="/memorie.svg"
+              alt=""
+              width={32}
+              height={32}
+              className="h-8 w-auto dark:invert"
+            />
             <h2>Memorie</h2>
           </div>
 
