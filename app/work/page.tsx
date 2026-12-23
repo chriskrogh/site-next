@@ -163,13 +163,15 @@ const Page: React.FC = () => {
 
         <section className="mt-12">
           <div className="mb-8 flex items-center gap-3">
-            <Image
-              src="/memorie.png"
-              alt=""
-              width={32}
-              height={32}
-              className="h-8 w-auto"
-            />
+            <span className="inline-flex shrink-0 items-center justify-center rounded-sm bg-foreground p-0.5 dark:bg-transparent dark:p-0">
+              <Image
+                src="/memorie.png"
+                alt=""
+                width={32}
+                height={32}
+                className="h-8 w-auto"
+              />
+            </span>
             <h2>Memorie</h2>
           </div>
 

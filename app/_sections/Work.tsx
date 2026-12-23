@@ -114,13 +114,15 @@ export const Work: React.FC = () => {
                 className="w-fit"
               >
                 <CardTitle className="flex items-center gap-2">
-                  <Image
-                    src="/memorie.png"
-                    alt=""
-                    width={20}
-                    height={20}
-                    className="h-5 w-auto"
-                  />
+                  <span className="inline-flex shrink-0 items-center justify-center rounded-sm bg-foreground p-0.5 dark:bg-transparent dark:p-0">
+                    <Image
+                      src="/memorie.png"
+                      alt=""
+                      width={20}
+                      height={20}
+                      className="h-5 w-auto"
+                    />
+                  </span>
                   Memorie
                 </CardTitle>
               </Link>
