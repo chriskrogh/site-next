@@ -115,11 +115,11 @@ export const Work: React.FC = () => {
               >
                 <CardTitle className="flex items-center gap-2">
                   <Image
-                    src="/memorie.svg"
+                    src="/memorie.png"
                     alt=""
                     width={20}
                     height={20}
-                    className="h-5 w-auto dark:invert"
+                    className="h-5 w-auto"
                   />
                   Memorie
                 </CardTitle>
